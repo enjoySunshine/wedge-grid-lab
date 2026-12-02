@@ -1,0 +1,28 @@
+{
+  "name": "wedge-grid-lab",
+  "version": "1.0.1",
+  "description": "Wedge grid layout",
+  "main": "index.js",
+  "dependencies": {
+    "turf-distance": "^1.0.1",
+    "turf-featurecollection": "^1.0.1",
+    "turf-point": "^2.0.1",
+    "turf-polygon": "^1.0.3"
+  },
+  "devDependencies": {
+    "tape": "^3.5.0",
+    "turf-bbox-polygon": "^1.0.1"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "turf",
+    "triangle",
+    "grid",
+    "polygons",
+    "analysis",
+    "gis"
+  ],
+  "license": "MIT"
+}
