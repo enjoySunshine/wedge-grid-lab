@@ -14,7 +14,8 @@
     "turf-bbox-polygon": "^1.0.1"
   },
   "scripts": {
-    "test": "node test.js"
+    "test": "node --test",
+    "record": "node scripts/build-stage-record.js"
   },
   "keywords": [
     "turf",

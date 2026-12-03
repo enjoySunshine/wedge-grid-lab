@@ -1,0 +1,311 @@
+{
+  "title": "展区双尺度三角网格灯位记录",
+  "stage": "展区",
+  "southwestOrigin": [
+    1.4,
+    46.2
+  ],
+  "northeastFrameCorner": [
+    1.95,
+    46.55
+  ],
+  "frame": {
+    "bbox": [
+      1.4,
+      46.2,
+      1.95,
+      46.55
+    ],
+    "longitudeSpan": 0.55,
+    "latitudeSpan": 0.3499999999999943
+  },
+  "rule": "两套网格均从西南角起算；不裁切到东北角，最东、最北保留冲出框后的实算值。",
+  "grids": [
+    {
+      "id": "9km",
+      "label": "9 公里",
+      "cellSize": 9,
+      "units": "kilometers",
+      "columns": 5,
+      "rows": 5,
+      "rectangles": 25,
+      "triangleCount": 50,
+      "expectedTriangleCount": 50,
+      "color": "#1d4ed8",
+      "fill": "#2563eb",
+      "fillOpacity": 0.14,
+      "firstTriangle": {
+        "ring": [
+          [
+            1.4,
+            46.2
+          ],
+          [
+            1.4,
+            46.28091354395383
+          ],
+          [
+            1.5169031334060896,
+            46.2
+          ],
+          [
+            1.4,
+            46.2
+          ]
+        ],
+        "southwestCorner": [
+          1.4,
+          46.2
+        ],
+        "upperCorner": [
+          1.4,
+          46.28091354395383
+        ],
+        "rightCorner": [
+          1.5169031334060896,
+          46.2
+        ],
+        "horizontalEdgeDeg": 0.11690313340608971,
+        "verticalEdgeDeg": 0.08091354395382666
+      },
+      "secondTriangle": {
+        "ring": [
+          [
+            1.4,
+            46.28091354395383
+          ],
+          [
+            1.5169031334060896,
+            46.28091354395383
+          ],
+          [
+            1.5169031334060896,
+            46.2
+          ],
+          [
+            1.4,
+            46.28091354395383
+          ]
+        ],
+        "sharesDiagonalWithFirst": [
+          [
+            1.4,
+            46.28091354395383
+          ],
+          [
+            1.5169031334060896,
+            46.2
+          ]
+        ]
+      },
+      "firstRectangle": {
+        "ring": [
+          [
+            1.4,
+            46.2
+          ],
+          [
+            1.4,
+            46.28091354395383
+          ],
+          [
+            1.5169031334060896,
+            46.28091354395383
+          ],
+          [
+            1.5169031334060896,
+            46.2
+          ],
+          [
+            1.4,
+            46.2
+          ]
+        ],
+        "southwestCorner": [
+          1.4,
+          46.2
+        ],
+        "northwestCorner": [
+          1.4,
+          46.28091354395383
+        ],
+        "northeastCorner": [
+          1.5169031334060896,
+          46.28091354395383
+        ],
+        "southeastCorner": [
+          1.5169031334060896,
+          46.2
+        ],
+        "horizontalEdgeDeg": 0.11690313340608971,
+        "verticalEdgeDeg": 0.08091354395382666
+      },
+      "bounds": {
+        "west": 1.4,
+        "south": 46.2,
+        "east": 1.9845156670304485,
+        "north": 46.604567719769136
+      },
+      "overflow": {
+        "eastBeyondNortheastFrame": 0.034515667030448505,
+        "northBeyondNortheastFrame": 0.05456771976913899,
+        "eastFromSouthwestLongitude": 0.5845156670304485,
+        "northFromSouthwestLatitude": 0.4045677197691333
+      },
+      "reconciliation": {
+        "frameWidthDeg": 0.55,
+        "frameHeightDeg": 0.3499999999999943,
+        "horizontalSpanDividedByHorizontalEdge": 4.70474985550173,
+        "verticalActualSpanDividedByVerticalEdge": 4.325604625595462,
+        "verticalZeroPointThreeFiveDividedByVerticalEdge": 4.325604625595532,
+        "verticalQuotientDifference": -7.016609515630989e-14
+      }
+    },
+    {
+      "id": "5mi",
+      "label": "5 英里",
+      "cellSize": 5,
+      "units": "miles",
+      "columns": 6,
+      "rows": 5,
+      "rectangles": 30,
+      "triangleCount": 60,
+      "expectedTriangleCount": 60,
+      "color": "#c2410c",
+      "fill": "#f97316",
+      "fillOpacity": 0.17,
+      "firstTriangle": {
+        "ring": [
+          [
+            1.4,
+            46.2
+          ],
+          [
+            1.4,
+            46.272343155950864
+          ],
+          [
+            1.5045207167784804,
+            46.2
+          ],
+          [
+            1.4,
+            46.2
+          ]
+        ],
+        "southwestCorner": [
+          1.4,
+          46.2
+        ],
+        "upperCorner": [
+          1.4,
+          46.272343155950864
+        ],
+        "rightCorner": [
+          1.5045207167784804,
+          46.2
+        ],
+        "horizontalEdgeDeg": 0.10452071677848052,
+        "verticalEdgeDeg": 0.07234315595086116
+      },
+      "secondTriangle": {
+        "ring": [
+          [
+            1.4,
+            46.272343155950864
+          ],
+          [
+            1.5045207167784804,
+            46.272343155950864
+          ],
+          [
+            1.5045207167784804,
+            46.2
+          ],
+          [
+            1.4,
+            46.272343155950864
+          ]
+        ],
+        "sharesDiagonalWithFirst": [
+          [
+            1.4,
+            46.272343155950864
+          ],
+          [
+            1.5045207167784804,
+            46.2
+          ]
+        ]
+      },
+      "firstRectangle": {
+        "ring": [
+          [
+            1.4,
+            46.2
+          ],
+          [
+            1.4,
+            46.272343155950864
+          ],
+          [
+            1.5045207167784804,
+            46.272343155950864
+          ],
+          [
+            1.5045207167784804,
+            46.2
+          ],
+          [
+            1.4,
+            46.2
+          ]
+        ],
+        "southwestCorner": [
+          1.4,
+          46.2
+        ],
+        "northwestCorner": [
+          1.4,
+          46.272343155950864
+        ],
+        "northeastCorner": [
+          1.5045207167784804,
+          46.272343155950864
+        ],
+        "southeastCorner": [
+          1.5045207167784804,
+          46.2
+        ],
+        "horizontalEdgeDeg": 0.10452071677848052,
+        "verticalEdgeDeg": 0.07234315595086116
+      },
+      "bounds": {
+        "west": 1.4,
+        "south": 46.2,
+        "east": 2.027124300670883,
+        "north": 46.56171577975431
+      },
+      "overflow": {
+        "eastBeyondNortheastFrame": 0.07712430067088305,
+        "northBeyondNortheastFrame": 0.011715779754311484,
+        "eastFromSouthwestLongitude": 0.6271243006708831,
+        "northFromSouthwestLatitude": 0.3617157797543058
+      }
+    }
+  ],
+  "edgeDifferences": {
+    "horizontalEdgeDeg_9kmMinus_5mi": 0.012382416627609194,
+    "verticalEdgeDeg_9kmMinus_5mi": 0.008570388002965501
+  },
+  "totalTriangles": 110,
+  "artifacts": {
+    "markdown": "lighting-sheet.md",
+    "json": "lighting-sheet.json",
+    "grid9km": "fixtures/out/stage-9km.geojson",
+    "grid5mile": "fixtures/out/stage-5mile.geojson",
+    "combinedGrids": "fixtures/out/stage-both-grids.geojson",
+    "stageMapWithFrame": "fixtures/out/stage-both.geojson",
+    "svg": "fixtures/out/stage-grid.svg"
+  }
+}
